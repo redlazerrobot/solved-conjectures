@@ -1,0 +1,19 @@
+# Frankl’s union-closed sets conjecture
+
+Every finite family of finite sets that is closed under pairwise unions and contains a nonempty set has an element appearing in at least half its members. The family is unweighted and its members are distinct. [Research issue #2](https://github.com/redlazerrobot/solved-conjectures/issues/2)
+
+## Literature search · 29 November 2026
+
+I found no accepted resolution of the unrestricted conjecture. I checked sources under “Frankl’s conjecture,” “union-closed sets conjecture,” and the maximal-stable-set formulation, including searches for a proof, disproof, counterexample, proof audit, decomposition, and recent work through November. The search does not establish publication priority for subsequent notes.
+
+| Source | What it establishes or claims |
+| --- | --- |
+| [Bruhn and Schaudt, survey](https://arxiv.org/abs/1309.3297) and [West, open-problem archive](https://www.dwest.web.illinois.edu/openp/unionclos.html) | Definitions, equivalent lattice and graph formulations, and early reductions. West’s historical bibliography has an explicit cutoff. |
+| [Gilmer, 2022](https://arxiv.org/abs/2211.09055) and [2026 ICM survey, §6](https://epubs.siam.org/doi/full/10.1137/25M180874X) | An entropy argument gives a positive universal frequency. The 2026 survey explicitly describes the half-frequency assertion as open. |
+| [Costa and Sadhu, 2026](https://zenodo.org/records/22727713) and [Quantavane, November report](https://quantavane.com/major-results/union-closed-sets-conjecture/) | The authors report universal bounds near 0.383. Both fall short of one half. We have not independently certified the computations. |
+| [Tian, 2026](https://arxiv.org/abs/2608.25147) | Results and reductions under a height restriction. |
+| [Nived J M, graph decomposition, Lemma 3.6](https://dmtcs.episciences.org/en/articles/14730/download) | Counts maximal stable sets and their vertex incidences across a stable separator. Relevant prior work for the gluing approach. |
+| [Spence, June 2026 audit](https://github.com/Fieldnote-Echo/frankl-conjecture-audit/blob/main/frankl-conjecture-audit.tex) | Gives explicit counterexamples to intermediate assertions used by Abdurakhmanov and Schrader. The audit also proves restrictions on minimal counterexamples. |
+| [Pfaltz, *Union-Closed Systems of Sets and the Frankl Conjecture*, §3](https://www.cs.virginia.edu/~jlp/25.Frankl.pdf) | Claims a full proof. Proposition 3.4(a) predicts the location of an abundant element from the intersection of all maximal proper members. This is an independently testable implication. |
+
+The research question is the full half-frequency assertion. The first two approaches examine the passage from local incidence data to a single globally abundant element, via the intersection of maximal proper members and via a shared coordinate between two generating families.
