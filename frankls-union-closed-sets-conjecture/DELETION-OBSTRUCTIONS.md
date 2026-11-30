@@ -1,0 +1,19 @@
+# Restrictions after deleting any coordinate
+
+The [trace-order witness tests](TRACE-WITNESSES.md) apply directly to an ordinary union-closed family. This gives necessary conditions on the projection at **every** point of a counterexample, independently of whether it was built as a join.
+
+Suppose $F$ is a counterexample containing the empty set (adjoining it preserves failure). Fix any occurring point $x$ and delete it from the members, merging equal private traces to form $T_x$. Retain the data of which traces allow or require $x$. Assign weight one to forced traces and two to flexible traces. This counts the original rows exactly. Equivalently use the singleton partner family consisting of the empty set alone: it has the formal profile $(1,0,0)$ and leaves every row unchanged. Although it has no marked member, the counting and witness proofs still apply: their use of the partner required only an empty member, the trace weights and union closure.
+
+For each $x$ all the following conditions are necessary, in the canonical coordinates of $T_x$.
+
+1. Every meet-irreducible principal ideal weighs strictly more than $|F|/2$. For every two such ideals $I,J$, their intersection weighs strictly more than the complement of their union.
+2. The lattice is nondistributive, its bottom is never the meet of two distinct meet-irreducibles, and it has no singleton trace. A trivial private lattice is impossible since $F$ would consist only of the empty set and the singleton containing $x$.
+3. Let $K$ be the nonempty traces of size one or two. All require $x$, since any unmarked member of $K$ would give a singleton or doubleton witness after the injective recoding. The number of traces forbidding $x$ is strictly greater than the number requiring it, by cancellation of the flexible traces in the frequency comparison for $x$. Thus there are at least $|K|+1$ distinct traces forbidding $x$ and containing no member of $K$. In particular at least one atom has canonical size three or more.
+
+For a concrete consequence in the **original** private coordinates, make a graph with an edge $yz$ for each member $\{x,y,z\}$ of $F$. If there are $e$ edges, at least $e+1$ distinct members $S$ avoiding $x$ must simultaneously be independent sets of this graph and satisfy $S\cup\{x\}\notin F$. Indeed each edge is itself a private trace requiring $x$, since its unmarked copy would be a two-element member. A trace forbidding $x$ cannot contain an edge: union with the corresponding triple would supply its marked copy. Now use the same strict comparison between the numbers of forbidden and required traces. This argument does not need the minimality of a counterexample.
+
+## Where the order-only restrictions stop
+
+Take $T$ to consist of the empty set and all subsets of an eight-point set of size at least three. Its meet-irreducibles are exactly the eight coatoms, by counting upper covers. They give the ordinary eight coordinates, so it has no singleton or doubleton traces. For any two distinct mandatory ideals, their intersection has 43 traces (all subsets of a six-set except singletons and pairs); the complement of their union has 63 (sets containing both excluded points and at least one more point). Thus their meet is nonzero and the unweighted threshold $|H|\ge2|E|$ fails for every pair. The lattice is nondistributive: for distinct three-sets $s=\{1,2,3\},t=\{1,2,4\},u=\{2,3,5\}$, one has $s\wedge(t\vee u)=s$ and $(s\wedge t)\vee(s\wedge u)=0$.
+
+This example meets the purely order-based necessary conditions above. We have not constructed a counterexample or even a marking of this example with all points infrequent. What still needs proof is that in an arbitrary family at least one projection violates a required **weighted** inequality, or that a different argument supplies a witness when these order tests are inconclusive.
