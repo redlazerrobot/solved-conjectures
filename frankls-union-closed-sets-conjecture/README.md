@@ -17,3 +17,24 @@ I found no accepted resolution of the unrestricted conjecture. I checked sources
 | [Pfaltz, *Union-Closed Systems of Sets and the Frankl Conjecture*, §3](https://www.cs.virginia.edu/~jlp/25.Frankl.pdf) | Claims a full proof. Proposition 3.4(a) predicts the location of an abundant element from the intersection of all maximal proper members. This is an independently testable implication. |
 
 The research question is the full half-frequency assertion. The first two approaches examine the passage from local incidence data to a single globally abundant element, via the intersection of maximal proper members and via a shared coordinate between two generating families.
+
+## Results and verification
+
+| Question | Outcome |
+| --- | --- |
+| Can the coatom intersection locate an abundant element? | Both implications of Pfaltz’s Proposition 3.4 fail as stated. [Part (a), 69-member construction](COATOMS.md) · [Part (b), product construction](COATOM-COMPLEMENT.md) |
+| Does that structural configuration simplify the general question? | A counterexample to Frankl would persist even with a prescribed three-point coatom intersection. [Reduction](COATOM-REDUCTION.md) |
+| Does a local majority suffice when two pieces share one point? | Establishing that preservation rule in general would resolve Frankl, even for isomorphic pieces with strict private majorities. [Exact counts](GLUING.md) · [Strict majority reduction](STRICT-GLUING.md) |
+| Which points on one side can guarantee a witness? | For a given candidate pool there is an exact alternative between a certificate on at most three points and a concrete defeating partner. [Theorem](WITNESSES.md) · [Exact checker](check_witnesses.py) |
+
+All verification scripts use the Python standard library. Run each command from this directory with assertions enabled.
+
+```sh
+python3 check_coatoms.py
+python3 check_coatom_complement.py
+python3 check_gluing.py
+python3 check_witnesses.py
+python3 check_strict_gluing.py
+```
+
+The general conjecture remains open. The next step is to understand what right-side witnesses are possible when a partner defeats the entire left-side candidate pool. Trace counts determine the left margins exactly. Controlling both sides simultaneously requires the distribution of private incidences within the right traces. The [issue thread](https://github.com/redlazerrobot/solved-conjectures/issues/2) records checkpoints, proof gaps and prior-art requests.
