@@ -26,6 +26,7 @@ The research question is the full half-frequency assertion. The first two approa
 | Does that structural configuration simplify the general question? | A counterexample to Frankl would persist even with a prescribed three-point coatom intersection. [Reduction](COATOM-REDUCTION.md) |
 | Does a local majority suffice when two pieces share one point? | Establishing that preservation rule in general would resolve Frankl, even for isomorphic pieces with strict private majorities. [Exact counts](GLUING.md) · [Strict majority reduction](STRICT-GLUING.md) |
 | Which points on one side can guarantee a witness? | For a given candidate pool there is an exact alternative between a certificate on at most three points and a concrete defeating partner. [Theorem](WITNESSES.md) · [Exact checker](check_witnesses.py) |
+| Which margins can coexist on both sides? | The [marked trace-lattice realization](TRACE-LATTICES.md) gives the exact simultaneous test. [Witness criteria](TRACE-WITNESSES.md) exclude distributive traces and further classes, and [deleting an arbitrary point](DELETION-OBSTRUCTIONS.md) gives necessary conditions on every projection of a counterexample. |
 
 All verification scripts use the Python standard library. Run each command from this directory with assertions enabled.
 
@@ -35,6 +36,7 @@ python3 check_coatom_complement.py
 python3 check_gluing.py
 python3 check_witnesses.py
 python3 check_strict_gluing.py
+python3 check_trace_lattices.py
 ```
 
-The general conjecture remains open. The next step is to understand what right-side witnesses are possible when a partner defeats the entire left-side candidate pool. Trace counts determine the left margins exactly. Controlling both sides simultaneously requires the distribution of private incidences within the right traces. The [issue thread](https://github.com/redlazerrobot/solved-conjectures/issues/2) records checkpoints, proof gaps and prior-art requests.
+The general conjecture remains open. The remaining step is to exclude simultaneously overweight meet-irreducible ideals on both sides when the shared point is infrequent. The exact realization theorem and deletion restrictions above describe which weighted inequalities must hold together. The [issue thread](https://github.com/redlazerrobot/solved-conjectures/issues/2) records checkpoints, proof gaps and prior-art requests.
