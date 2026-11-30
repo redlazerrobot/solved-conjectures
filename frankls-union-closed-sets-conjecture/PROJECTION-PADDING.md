@@ -23,7 +23,7 @@ Take the product of two disjoint copies of
 $$
 P_r=\{\varnothing\}\cup\{\{z\}\cup A:A\subseteq [r]\}.
 $$
-Write $M=2^r+1$. In one copy the margin of $z$ is $2^r-1$ and every other point has margin $-1$. In the product each margin is multiplied by $M$.
+This unmodified product is the two-factor instance of [Das and Wu, Example 4.3](https://arxiv.org/abs/2412.03862). Here we replace selected fibers over it to control designated projections. Write $M=2^r+1$. In one copy the margin of $z$ is $2^r-1$ and every other point has margin $-1$. In the product each margin is multiplied by $M$.
 
 Modify the two fibers over $(\varnothing,\varnothing)$ and $(\{z_1\},\varnothing)$ to have $B=\varnothing$ only. For the $N$ interval fibers use distinct $(\{z_1,i\},\varnothing)$, where $i$ is an ordinary point of the first copy. The only auxiliary rows strictly below one of these are the two just specified. Unions landing there from below leave the designated interval unchanged when one input has that auxiliary row, and two strictly lower inputs cannot generate it. The two bottom fibers are closed under their possible unions. Every other target fiber is full. Choose $r\ge\max(1,N)$ so large that $M>N+2+L$. The perturbation bound proves that the two markers are strictly abundant and every ordinary auxiliary point has margin at most $-L$ in every proper designated projection.
 
