@@ -27,6 +27,8 @@ The research question is the full half-frequency assertion. The first two approa
 | Does a local majority suffice when two pieces share one point? | Establishing that preservation rule in general would resolve Frankl, even for isomorphic pieces with strict private majorities. [Exact counts](GLUING.md) · [Strict majority reduction](STRICT-GLUING.md) |
 | Which points on one side can guarantee a witness? | For a given candidate pool there is an exact alternative between a certificate on at most three points and a concrete defeating partner. [Theorem](WITNESSES.md) · [Exact checker](check_witnesses.py) |
 | Which margins can coexist on both sides? | The [marked trace-lattice realization](TRACE-LATTICES.md) gives the exact simultaneous test. [Witness criteria](TRACE-WITNESSES.md) exclude distributive traces and further classes, and [deleting an arbitrary point](DELETION-OBSTRUCTIONS.md) gives necessary conditions on every projection of a counterexample. |
+| Can designated witnesses change independently across deletions? | [Every compatible margin table is realizable](PROJECTION-MARGINS.md), even with [all projection sizes held fixed](FIXED-PROJECTION-SIZES.md). [Product constructions](PROJECTION-PADDING.md) control outside witnesses and transfer the result to a hypothetical counterexample. |
+| Which deletion constraint uses all survivors? | The [two-frequency descent](TWO-FREQUENCY-DESCENT.md) equates unrestricted Frankl with a bound on the sum of the two largest frequencies. Every smaller projection of a minimum counterexample must satisfy the bound when at least two points survive. |
 
 All verification scripts use the Python standard library. Run each command from this directory with assertions enabled.
 
@@ -37,6 +39,8 @@ python3 check_gluing.py
 python3 check_witnesses.py
 python3 check_strict_gluing.py
 python3 check_trace_lattices.py
+python3 check_projection_margins.py
+python3 check_two_frequency_descent.py
 ```
 
-The general conjecture remains open. The remaining step is to exclude simultaneously overweight meet-irreducible ideals on both sides when the shared point is infrequent. The exact realization theorem and deletion restrictions above describe which weighted inequalities must hold together. The [issue thread](https://github.com/redlazerrobot/solved-conjectures/issues/2) records checkpoints, proof gaps and prior-art requests.
+The general conjecture remains open. For one-point joins the gap is to exclude simultaneously overweight meet-irreducible ideals on both sides when the shared point is infrequent. For coordinate deletions the new question is whether some erasure in a smallest counterexample leaves the combined frequency of every surviving pair below the projected size. The descent would then give a smaller counterexample. Arbitrary signs on a designated subset alone cannot force this step. The [issue thread](https://github.com/redlazerrobot/solved-conjectures/issues/2) records checkpoints, proof gaps and prior-art requests.
